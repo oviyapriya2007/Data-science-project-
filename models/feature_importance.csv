@@ -1,0 +1,9 @@
+Feature,Importance
+Satisfaction Rating (1-5),0.21302881516635125
+Taste Rating (1-5),0.20708621475762015
+Temperature Rating (1-5),0.18375710396354664
+Hygiene Rating (1-5),0.1541326057536938
+Polarity Score,0.11584595052192975
+Quantity Rating (1-5),0.0966753041611499
+Main Meals of the Day_Dinner,0.01511035974810374
+Main Meals of the Day_Lunch,0.014363645927604769
